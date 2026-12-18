@@ -160,5 +160,5 @@ The GitHub repository is archived on Zenodo:
 
 > Repository DOI: https://doi.org/10.5281/zenodo.25383514
 
-(Replace the placeholder with the DOI minted when the GitHub release is archived.)
+
 
