@@ -1,0 +1,140 @@
+{
+  "qc": {
+    "PCH": {
+      "genome": 280876046.0,
+      "masked_summary": 59274274.0,
+      "masked_landscape": 59191936.0,
+      "diff_pct": -0.13891017880708248,
+      "pct_masked_recalc": 21.0740420348982,
+      "bp_denovo_unmatched": 13653161.0,
+      "bp_dfam_unknown_class": 23608193.0,
+      "has_allrep": true
+    },
+    "LSP": {
+      "genome": 235131629.0,
+      "masked_summary": 102319392.0,
+      "masked_landscape": 102197181.0,
+      "diff_pct": -0.11944070191503874,
+      "pct_masked_recalc": 43.463817026504756,
+      "bp_denovo_unmatched": 76374776.0,
+      "bp_dfam_unknown_class": 4324287.0,
+      "has_allrep": true
+    },
+    "CPR": {
+      "genome": 253974633.0,
+      "masked_summary": 112533745.0,
+      "masked_landscape": 112402490.0,
+      "diff_pct": -0.11663612545730173,
+      "pct_masked_recalc": 44.25736880580511,
+      "bp_denovo_unmatched": 75474062.0,
+      "bp_dfam_unknown_class": 4406305.0,
+      "has_allrep": true
+    },
+    "NSA": {
+      "genome": 256740106.0,
+      "masked_summary": 136006698.0,
+      "masked_landscape": 135817554.0,
+      "diff_pct": -0.13906962140938087,
+      "pct_masked_recalc": 52.900793770023604,
+      "bp_denovo_unmatched": 75343655.0,
+      "bp_dfam_unknown_class": 3383926.0,
+      "has_allrep": true
+    },
+    "CFO": {
+      "genome": 612615498.0,
+      "masked_summary": 359467320.0,
+      "masked_landscape": 359134014.0,
+      "diff_pct": -0.09272219794556011,
+      "pct_masked_recalc": 58.62307029000432,
+      "bp_denovo_unmatched": 261407020.0,
+      "bp_dfam_unknown_class": 9638428.0,
+      "has_allrep": true
+    },
+    "APA": {
+      "genome": 597012353.0,
+      "masked_summary": 407830447.0,
+      "masked_landscape": 407515669.0,
+      "diff_pct": -0.07718354583761619,
+      "pct_masked_recalc": 68.25916866748652,
+      "bp_denovo_unmatched": 245905573.0,
+      "bp_dfam_unknown_class": 20345082.0,
+      "has_allrep": true
+    },
+    "PNI": {
+      "genome": 674098515.0,
+      "masked_summary": 470607903.0,
+      "masked_landscape": 470170355.0,
+      "diff_pct": -0.09297506421178821,
+      "pct_masked_recalc": 69.74801821066168,
+      "bp_denovo_unmatched": 277317814.0,
+      "bp_dfam_unknown_class": 58313371.0,
+      "has_allrep": true
+    },
+    "AFU": {
+      "genome": 695910864.0,
+      "masked_summary": 475467383.0,
+      "masked_landscape": 474947786.0,
+      "diff_pct": -0.1092813132041909,
+      "pct_masked_recalc": 68.24836492278126,
+      "bp_denovo_unmatched": 371810680.0,
+      "bp_dfam_unknown_class": 15096993.0,
+      "has_allrep": true
+    },
+    "PCU": {
+      "genome": 748493741.0,
+      "masked_summary": 534686081.0,
+      "masked_landscape": 534421489.0,
+      "diff_pct": -0.04948548492325537,
+      "pct_masked_recalc": 71.39959357388935,
+      "bp_denovo_unmatched": 397879390.0,
+      "bp_dfam_unknown_class": 21688745.0,
+      "has_allrep": true
+    },
+    "DQU": {
+      "genome": 778793874.0,
+      "masked_summary": 548651866.0,
+      "masked_landscape": 548192938.0,
+      "diff_pct": -0.08364648485493349,
+      "pct_masked_recalc": 70.38999102347844,
+      "bp_denovo_unmatched": 373131376.0,
+      "bp_dfam_unknown_class": 10858335.0,
+      "has_allrep": true
+    },
+    "PJA": {
+      "genome": 818372737.0,
+      "masked_summary": 611305305.0,
+      "masked_landscape": 611012766.0,
+      "diff_pct": -0.047854811271431714,
+      "pct_masked_recalc": 74.66191606527089,
+      "bp_denovo_unmatched": 395545621.0,
+      "bp_dfam_unknown_class": 7384759.0,
+      "has_allrep": true
+    },
+    "HRU": {
+      "genome": 890553490.0,
+      "masked_summary": 678657540.0,
+      "masked_landscape": 678228290.0,
+      "diff_pct": -0.06324986826198085,
+      "pct_masked_recalc": 76.15806322874553,
+      "bp_denovo_unmatched": 341504457.0,
+      "bp_dfam_unknown_class": 97984715.0,
+      "has_allrep": true
+    },
+    "OAR": {
+      "genome": 911917119.0,
+      "masked_summary": 696146877.0,
+      "masked_landscape": 695811881.0,
+      "diff_pct": -0.04812145411664326,
+      "pct_masked_recalc": 76.30209659437263,
+      "bp_denovo_unmatched": 116868026.0,
+      "bp_dfam_unknown_class": 274847088.0,
+      "has_allrep": true
+    }
+  },
+  "correlations": {
+    "r_size_vs_total": 0.8828859670776154,
+    "r_size_vs_classified": 0.6804487861135927,
+    "r_size_vs_unclassified_share": -0.06492633379883653
+  },
+  "n_species": 13
+}
